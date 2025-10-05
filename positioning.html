@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Positioning Practice</title>
+  <style>
+    /* 🌍 Basic page setup */
+    body {
+      margin: 0;
+      padding: 0;
+      height: 110vh;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* 📦 Main container box */
+    .container {
+      position: relative;
+      width: 90vw;
+      height: 90vh;
+
+      background-color: #fff;
+      border: 2px solid #333;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      border-radius: 10px;
+    }
+
+    /* 🧭 Corner positions */
+    .top-left {
+      position: absolute;
+      top: 10px;
+      left: 15px;
+    }
+
+    .top-right {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+    }
+
+    .bottom-left {
+      position: absolute;
+      bottom: 10px;
+      left: 15px;
+    }
+
+    .bottom-right {
+      position: absolute;
+      bottom: 10px;
+      right: 15px;
+    }
+
+    /* 🎯 Center text */
+    .center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #222;
+    }
+
+    /* ✨ General text styling */
+    .container div {
+      font-size: 1.8vw;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-left">Top Left</div>
+    <div class="top-right">Top Right</div>
+    <div class="bottom-left">Bottom Left</div>
+    <div class="bottom-right">Bottom Right</div>
+    <div class="center">Center</div>
+  </div>
+
+</body>
+</html>
+
